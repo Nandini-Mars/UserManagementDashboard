@@ -1,0 +1,88 @@
+body {
+  padding: 8px;
+  text-align: left;
+  background-color: #faf8c5;
+  background-image: url("../assets/backgroundImage.avif");
+  word-spacing: 0.5rem;
+}
+
+.table th {
+  background: #f0f0f0;
+  color: purple;
+  word-spacing: 0.5rem;
+}
+
+.table {
+  color: #fff;
+  word-spacing: 0.5rem;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+}
+
+.error {
+  color: red;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  word-spacing: 0.5rem;
+}
+
+.form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  word-spacing: 0.5rem;
+}
+
+.form h2 {
+  margin-top: 0;
+  word-spacing: 0.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  word-spacing: 0.5rem;
+}
+
+.error {
+  font-size: 12px;
+  color: red;
+  display: block;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+h1 {
+  color: #fff;
+  word-spacing: 0.5rem;
+}
+
+button {
+  color: purple;
+  word-spacing: 0.5rem;
+}
